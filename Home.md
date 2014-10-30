@@ -1,0 +1,21 @@
+GLHL o OpenGL Helper Libraries is an open library that has fancy implementation of OpenGL libraries in order to make easier to deal with the GPU. This library started with the objective of been used in arm platform that only are compatible with OpenGL ES 2.0 or less (Where is not possible to use Directly OpenCL). Generally OpenGL has backward compatibility so it also possible to use this library in almost every platform in spite of been newer.
+
+### OpenGL and GLSL summaries
+* GLSL (OpenGL Shader Library) Basics
+* OpenGL...
+
+
+### GLHL API reference
+
+### Further Reading
+* [LightHouse3D - GLSL 1.2 Tutorial](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
+* [NEHE - GLSL an introduction](http://nehe.gamedev.net/article/glsl_an_introduction/25007/)
+* [OpenGL Shading Language Specifications](https://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf)
+* [OpenGL ES 2.0 Specifications](https://www.khronos.org/registry/gles/specs/2.0/es_full_spec_2.0.25.pdf)
+
+### References
+* [Khronos Group - Standard specifications](https://www.khronos.org/opengles/2_X/)
+* [OpenGL Wiki](http://en.wikipedia.org/wiki/OpenGL)
+
+
+### Greetings
