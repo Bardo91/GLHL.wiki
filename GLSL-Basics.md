@@ -12,3 +12,5 @@ There are several keywords related to variable's types in Shading Language. Here
     * **samplers** (sampler1D, sampler2D, Sampler3D, SamplerCube...): Samplers are buffer arrays that are commonly used to store textures.
 
 # Statements and Functions
+* Statemens: GLSL has c-like statments as **if()...else**, **for(;;)**, **while()** & **do...while()** statements
+* 
