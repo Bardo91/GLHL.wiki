@@ -15,6 +15,12 @@ There are several keywords related to variable's types in Shading Language. Here
 
 * **structures**: It's also possible to declare structs using **struct** keyword and the behave as _c structures_
 
+## Accessing attributes and uniforms with OpenGL
+As mentioned previously attributes and uniforms are input variables from OpenGL to shaders. OpenGL provide a set of functions that allows the user to set the value of these variables.
+
+* Accessing uniforms: There are several ways of accessing uniform variables depend of it's type:
+_GLint glGetUniformLocation(GLuint program, const char *name);_
+
 # Statements and Functions
 * Statemens: GLSL has c-like statments as **if()...else**, **for(;;)**, **while()** & **do...while()** statements
 * Functions: Functions in GLSL has also c-like structure. Functions can return any type but arrays using _return_ statement. Also, arguments can be inputs or outputs using **in** and **out** keyword or both using **inout** (By default are inputs if it's not specified).
