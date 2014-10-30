@@ -15,7 +15,7 @@ There are several keywords related to variable's types in Shading Language. Here
 
 * **structures**: It's also possible to declare structs using **struct** keyword and the behave as _c structures_
 
-## Accessing attributes and uniforms with OpenGL
+### Accessing attributes and uniforms with OpenGL
 As mentioned previously attributes and uniforms are input variables from OpenGL to shaders. OpenGL provide a set of functions that allows the user to set the value of these variables.
 
 **Accessing uniforms**: There are several ways of accessing uniform variables depend of it's type: To get the location of an uniform variable we need to call this function: _GLint glGetUniformLocation(GLuint program, const char *name);_ it returns an integer which represents that variable. Once we've got the location of the variable, it can be written using functions like:
@@ -26,6 +26,13 @@ As mentioned previously attributes and uniforms are input variables from OpenGL 
 * void glUniform4f(GLint location, GLfloat v0, GLfloat v1, GLfloat v2, GLfloat v3);
 * GLint glUniform{1,2,3,4}fv(GLint location, GLsizei count, GLfloat *v);
 * GLint glUniformMatrix{2,3,4}fv(GLint location, GLsizei count, GLboolean transpose, GLfloat *v);
+
+**Accessing attributes**: Attributes works similarly that uniforms. Firstly we need to get the location of the variable using: _GLint glGetAttribLocation(GLuint program,char *name);_ . Afterwards, it's possible to write into the variable using functions like:
+void glVertexAttrib1f(GLint location, GLfloat v0);
+void glVertexAttrib2f(GLint location, GLfloat v0, GLfloat v1);
+void glVertexAttrib3f(GLint location, GLfloat v0, GLfloat v1,GLfloat v2);
+void glVertexAttrib4f(GLint location, GLfloat v0, GLfloat v1,,GLfloat v2, GLfloat v3);
+GLint glVertexAttrib{1,2,3,4}fv(GLint location, GLfloat *v);
 
 # Statements and Functions
 * Statemens: GLSL has c-like statments as **if()...else**, **for(;;)**, **while()** & **do...while()** statements
