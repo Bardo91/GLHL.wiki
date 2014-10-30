@@ -11,7 +11,7 @@ There are several keywords related to variable's types in Shading Language. Here
     * **matrixes** (mat2, mat3 & mat4): similar to vector but with matrix types (Which are heavely used in OpenGL)
     * **samplers** (sampler1D, sampler2D, Sampler3D, SamplerCube...): Samplers are buffer arrays that are commonly used to store textures.
 
-* **Built-in variables**: there are several built-in that can be found in the [OpenGL Shadin Language Specifications](https://www.opengl.org/registry/doc/GLSLangSpec.Full.1.20.8.pdf) (And are sumarized in the [OpenGL Wiki](https://www.opengl.org/wiki/Built-in_Variable_(GLSL))
+* **Built-in variables**: there are several built-in that can be found in the [OpenGL Shading Language Specifications](https://www.opengl.org/registry/doc/GLSLangSpec.Full.1.20.8.pdf) (And are sumarized in the [OpenGL Wiki](https://www.opengl.org/wiki/Built-in_Variable_(GLSL))
 
 * **structures**: It's also possible to declare structs using **struct** keyword and the behave as _c structures_
 
