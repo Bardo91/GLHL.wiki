@@ -4,3 +4,11 @@ There are several keywords related to variable's types in Shading Language. Here
     * **uniform**: an uniform variable is a value that is unique per primitive (It's value cant be change between _glBegin _and _glEnd_). These variables can be read but not written in both shaders (vertex and fragment)
     * **attributes**: these variables contains vertex data and can be updated at anytime. Attributes only can be read (but not written) in vertex shader.
     * **varying**: these variables store interpolations between vertex data and can be access in the fragment shader. Hence it's a kind of communication between vertex and fragment shaders.
+
+* Data types: GLSL has come c-like variable types
+    * **float**, **int**, **bool**.
+    * **vectors** (vec2, vec3, vec4, bvec2, ivec2...): These variables has c-like calls and [moreover language helps](http://www.lighthouse3d.com/tutorials/glsl-tutorial/data-types-and-variables).
+    * **matrixes** (mat2, mat3 & mat4): similar to vector but with matrix types (Which are heavely used in OpenGL)
+    * **samplers** (sampler1D, sampler2D, Sampler3D, SamplerCube...): Samplers are buffer arrays that are commonly used to store textures.
+
+# Statements and Functions
