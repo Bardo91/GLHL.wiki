@@ -9,7 +9,7 @@ There are several keywords related to variable's types in Shading Language. Here
     * **float**, **int**, **bool**.
     * **vectors** (vec2, vec3, vec4, bvec2, ivec2...): These variables has c-like calls and [moreover language helps](http://www.lighthouse3d.com/tutorials/glsl-tutorial/data-types-and-variables).
     * **matrixes** (mat2, mat3 & mat4): similar to vector but with matrix types (Which are heavely used in OpenGL)
-    * **samplers** (sampler1D, sampler2D, Sampler3D, SamplerCube...): Samplers are buffer arrays that are commonly used to store textures.
+    * **samplers** (sampler1D, sampler2D, sampler3D, samplerCube...): Samplers are buffer arrays that are commonly used to store textures. However, in OpenGL GLSL only exists sampler2D and samplerCube.
 
 * **Built-in variables**: there are several built-in that can be found in the [OpenGL Shading Language Specifications](https://www.opengl.org/registry/doc/GLSLangSpec.Full.1.20.8.pdf) (And are sumarized in the [OpenGL Wiki](https://www.opengl.org/wiki/Built-in_Variable_(GLSL))
 
