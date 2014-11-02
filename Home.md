@@ -9,6 +9,7 @@ GLHL o OpenGL Helper Libraries is an open library that has fancy implementation 
 
 ### Further Reading
 * [LightHouse3D - GLSL 1.2 Tutorial](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
+* [OpenGL tutorials](http://www.opengl-tutorial.org/)
 * [NEHE - GLSL an introduction](http://nehe.gamedev.net/article/glsl_an_introduction/25007/)
 * [OpenGL Shading Language Specifications](https://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf)
 * [OpenGL ES 2.0 Specifications](https://www.khronos.org/registry/gles/specs/2.0/es_full_spec_2.0.25.pdf)
