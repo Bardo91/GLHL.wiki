@@ -18,7 +18,7 @@ This line will download the proper headers and binaries to use it with GLHL.
 
 `sudo apt-get install libsoil-dev`
 
-Now the system is ready to use GLHL
+Now the system is ready to use GLHL.
 
 ## Configure compilation
 ### Windows (Visual Studio)
