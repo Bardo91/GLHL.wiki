@@ -9,10 +9,13 @@ In both, Windows and Linux, there are the sames dependencies; basically [GLEW](h
 
 ### Linux
 **GLEW** need to be downloaded from the repositories if you don't have it. So the first step is to open a terminal an call:
+
 `sudo apt-get install libglew-dev`
+
 This line will download the proper headers and binaries to use it with GLHL.
 
 **SOIL**, SOIL need to be downloaded also. To do that, type in a terminal:
+
 `sudo apt-get install libsoil-dev`
 
 Now the system is ready to use GLHL
