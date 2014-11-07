@@ -5,7 +5,9 @@ GLHL o OpenGL Helper Libraries is an open library that has fancy implementation 
 * OpenGL...
 
 
-### GLHL API reference
+### GLHL reference
+* [Configuring your project](https://github.com/Bardo91/GLHL/wiki/Configure-Project)
+* [API reference]()
 
 ### Further Reading
 * [LightHouse3D - GLSL 1.2 Tutorial](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
