@@ -2,6 +2,6 @@ Sometimes you don't need to display what you want to render, however yo want to 
 
 There are several ways of using framebuffers (Henceforth FB). Here we focus in using them with [textures]() to process or save them afterwards. As every OpenGl object there are a compound of functions to use them (with the typical gramma as glGen... glBind... etc...).
 
-* void glGenFrameBuffer(sizei _n, GLuin *_frameBuffers): this function is used to create framebuffers. __n_ parameters tells OpenGL the number of FB to be created, and __frameBuffers_ is an array of framebuffers.
-* void glDeleteFrameBuffer(sizei _n, GLuin *_frameBuffers): this function is used to delete existing framebuffers. __n_ parameters tells OpenGL the number of FB to be deleted, and __frameBuffers_ is an array of framebuffers.
-* void glBindFrameBuffer(enum __target_, GLuint __frameBuffer_): This function bind the FB, this make OpenGL to do operations on it. __target_ can be one of  _GL_DRAW_FRAMEBUFFER, GL_READ_FRAMEBUFFER, or GL_FRAMEBUFFER_ (to make framebuffer writable, readable or both writable and readable). The second parameter __frameBuffer_ is the ID of the framebuffer to be used.
+* void glGenFrameBuffer(sizei n, GLuin *frameBuffers): this function is used to create framebuffers. _n_ parameters tells OpenGL the number of FB to be created, and _frameBuffers_ is an array of framebuffers.
+* void glDeleteFrameBuffer(sizei n, GLuin *frameBuffers): this function is used to delete existing framebuffers. _n_ parameters tells OpenGL the number of FB to be deleted, and _frameBuffers_ is an array of framebuffers.
+* void glBindFrameBuffer(enum _target_, GLuint _frameBuffer_): This function bind the FB, this make OpenGL to do operations on it. _target_ can be one of  GL_DRAW_FRAMEBUFFER, GL_READ_FRAMEBUFFER, or GL_FRAMEBUFFER (to make framebuffer writable, readable or both writable and readable). The second parameter _frameBuffer_ is the ID of the framebuffer to be used.
