@@ -19,5 +19,6 @@ Getting it back to the file is as simple as calling:
 * int **SOIL_save_image** ( const char *_filename, int _image_type, int _width, int _height, int _channels, const unsigned char *const _data );
 
 an example:
+
     ´SOIL_save_image ( "img.bmp", SOIL_SAVE_TYPE_BMP, 640, 480, 3, &buf[0] );´
 
