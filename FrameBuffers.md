@@ -12,6 +12,7 @@ Once the buffer is created and bound to the OpenGL state it's possible to attach
 * **void glFramebufferTexture2D(GLenum _target_, GLenum _attachment_, GLenum _textarget_, GLuint texture, GLint _level_)**: 
 
 _Parameters_:
+
      * target: GL_DRAW_FRAMEBUFFER, GL_READ_FRAMEBUFFER, or GL_FRAMEBUFFER. GL_FRAMEBUFFER is equivalent to GL_DRAW_FRAMEBUFFER;
      * attachment: GL_COLOR_ATTACHMENTi, GL_DEPTH_ATTACHMENT, GL_STENCIL_ATTACHMENT or GL_DEPTH_STENCIL_ATTACHMMENT;
      * textarget: the type of texture to attatch, can be the face of a cube map;
