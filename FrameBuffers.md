@@ -19,3 +19,9 @@ _Parameters_:
     - texture: the texture name. If zero then the previously attached texture is detached;
     - level: the selected mipmap level;
     - layer: the selected layer.
+
+
+Finally we need to specify to GL the attachment where we want to render to:
+
+* void **glDrawBuffers**(GLsizei n, const GLenum * bufs); with n the number of attachments and bufs the desired attachments.
+
