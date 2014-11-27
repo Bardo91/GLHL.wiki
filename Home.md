@@ -1,4 +1,4 @@
-GLHL o OpenGL Helper Libraries is an open crossplatform library that has ease-to-use implementation of OpenGL libraries in order to make easier to deal with the GPU. This library started with the objective of been used in arm platform that only are compatible with OpenGL ES 2.0 (Where is not possible to use Directly OpenCL). Generally OpenGL has backward compatibility so it also possible to use this library in almost every platform in spite of been newer.
+GLHL o OpenGL Helper Libraries is an open crossplatform library that is an ease-to-use implementation of OpenGL libraries in order to make easier to deal with the GPU in image processing applications. This library started with the target of been used in arm platform that only are compatible with OpenGL ES 2.0 (Where is not possible to use Directly OpenCL). Generally OpenGL has backward compatibility so it also possible to use this library in almost every platform.
 
 
 ### GLHL reference
