@@ -1,7 +1,10 @@
-In this section is described every class of the repository and it use.
+This section describes every class of the repository and it use.
 
-### API classes
-* **DriverGPU**:
-* **WindowGL**:
-* **Shader**:
-* **ShaderProgram**:
+## Basic Classes
+* Base:
+* GLSL:
+* Types:
+
+
+## Tutorials
+* Start working with GLHL
