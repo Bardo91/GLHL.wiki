@@ -4,7 +4,7 @@ GLHL o OpenGL Helper Libraries is an open crossplatform library that is an ease-
 ### GLHL reference
 * [API reference](https://github.com/Bardo91/GLHL/wiki/API-reference)
 * [Configuring your project](https://github.com/Bardo91/GLHL/wiki/Configure-Project)
-* [OpenGL ES 2.0 & ARM-MALI](https://github.com/Bardo91/GLHL/wiki/OpenGL-2.0-&-ARM-MALI)
+* [X window troubleshooting]()
 
 
 ### OpenGL and GLSL summaries
