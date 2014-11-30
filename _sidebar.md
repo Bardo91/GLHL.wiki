@@ -1,12 +1,12 @@
-* Home
-* GLHL Reference:
-     * API reference.
-     * Setting up.
-     * Testing GLHL Remotely.
-     * Common utilities.
-* OpenGL and GLSL summaries:
-     * GLSL (OpenGL Shading Language) basic variables and keywords.
-     * OpenGL - FrameBuffers.
-     * OpenGL - Textures.
-* Further Reading.
-* References.
+* [Home](https://github.com/Bardo91/GLHL/wiki)
+* [GLHL Reference](https://github.com/Bardo91/GLHL/wiki#glhl-reference):
+     * [API reference](https://github.com/Bardo91/GLHL/wiki/API-reference).
+     * [Setting up](https://github.com/Bardo91/GLHL/wiki/Setting-up).
+     * [Testing GLHL Remotely](https://github.com/Bardo91/GLHL/wiki/Testing-GLHL-Remotely).
+     * [Common utilities](https://github.com/Bardo91/GLHL/wiki/Utilities).
+* [OpenGL and GLSL summaries](https://github.com/Bardo91/GLHL/wiki/Utilities):
+     * [GLSL (OpenGL Shading Language) basic variables and keywords](https://github.com/Bardo91/GLHL/wiki/GLSL-basic-variables-and-keywords).
+     * [OpenGL - FrameBuffers](https://github.com/Bardo91/GLHL/wiki/FrameBuffers).
+     * [OpenGL - Textures](https://github.com/Bardo91/GLHL/wiki/Textures).
+* [Further Reading](https://github.com/Bardo91/GLHL/wiki/Utilities).
+* [References](https://github.com/Bardo91/GLHL/wiki/Utilities).
