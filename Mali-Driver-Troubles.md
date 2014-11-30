@@ -4,8 +4,7 @@
 
 
 ***
-1. **Can't find driver libraries**: If you've got this kind of error:
-
+### **Can't find driver libraries**: If you've got this kind of error.
 
 	libGL error: MESA-LOADER: malformed or no PCI ID
 	libGL error: dlopen /usr/lib/arm-linux-gnueabihf/dri/exynos_dri.so failed (/usr/lib/arm-linux-gnueabihf/dri/exynos_dri.so: cannot open shared object file: No such file or directory)
