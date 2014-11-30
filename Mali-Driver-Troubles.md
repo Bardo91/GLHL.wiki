@@ -13,3 +13,7 @@
 	libGL error: unable to load driver: exynos_dri.so
 	libGL error: driver pointer missing
 	libGL error: failed to load driver: exynos
+
+It means that you have some mess with [mesa](http://www.mesa3d.org/), odroid and mali drivers. To solve this follow this instructions:
+
+666 TODO:
