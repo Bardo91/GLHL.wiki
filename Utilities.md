@@ -19,5 +19,15 @@ Once inside GDB there are several [commands](http://www.yolinux.com/TUTORIALS/GD
 * **where**: Shows current line number and which function you are in.
 
 ### [x11vnc](http://www.karlrunge.com/x11vnc/)
+x11vnc allows one to view remotely and interact with real X displays (i.e. a display corresponding to a physical monitor, keyboard, and mouse) with any VNC viewer. To use it simply type in the console:
+     `x11vnc`
 
-666 TODO
+There are many parameters and configuration that can be changed to customize the behavior of this operation, however is not the issue.
+
+**Notes:**
+* x11vnc does not start the X display. X's default display must be created previously using any application that interface with it (X, Xorg, xinit, xstart, startx...).
+* By default x11vnc start the vncserver with the :0 display.
+* If you decide to change the default display from :0 to another, take care about the new display's characteristics (These one must be suited to your GL application characteristics).
+
+
+666 TODO: continue
