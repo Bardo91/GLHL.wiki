@@ -6,6 +6,7 @@ GLHL o OpenGL Helper Libraries is an open crossplatform library that is an ease-
 * [Setting up](https://github.com/Bardo91/GLHL/wiki/Setting-up)
 * [Testing GLHL Remotely](https://github.com/Bardo91/GLHL/wiki/Testing-GLHL-Remotely)
 * [Common utilities](https://github.com/Bardo91/GLHL/wiki/Utilities)
+* [Odroid's troubleshooting](https://github.com/Bardo91/GLHL/wiki/Odroid's-Troubleshooting)
 
 
 ### OpenGL and GLSL summaries
