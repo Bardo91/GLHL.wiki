@@ -1,6 +1,6 @@
 ## Summary of common useful utilities
 * [GDB](https://github.com/Bardo91/GLHL/wiki/Utilities#GDB): gcc debugger
-* x11vnc: remote desktop
+* [x11vnc](https://github.com/Bardo91/GLHL/wiki/Utilities#x11vnc): remote desktop
 
 
 ### [GDB](http://www.gnu.org/software/gdb/)
