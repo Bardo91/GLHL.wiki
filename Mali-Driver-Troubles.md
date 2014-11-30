@@ -1,4 +1,4 @@
-1. **Can't find driver libraries**
+1. [**Can't find driver libraries**](https://github.com/Bardo91/GLHL/wiki/Mali-Driver-Troubles#cant-find-driver-libraries-if-youve-got-this-kind-of-error)
 
 
 
