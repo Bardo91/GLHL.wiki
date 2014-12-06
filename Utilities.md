@@ -17,6 +17,8 @@ Once inside GDB there are several [commands](http://www.yolinux.com/TUTORIALS/GD
 * **step** or **s**: Step to next line of code. Will step into a function.
 * **next** or **n**: Execute next line of code. Will not enter functions.
 * **where**: Shows current line number and which function you are in.
+* **print** [variable]: print variable information
+* **set print pretty on**: set expanded print
 
 ### [x11vnc](http://www.karlrunge.com/x11vnc/)
 x11vnc allows one to view remotely and interact with real X displays (i.e. a display corresponding to a physical monitor, keyboard, and mouse) with any VNC viewer. To use it simply type in the console:
