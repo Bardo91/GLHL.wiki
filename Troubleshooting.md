@@ -1,5 +1,5 @@
 Common errors:
-1. [**Can't connect to X server**]()
+1. [**Can't connect to X server**](https://github.com/Bardo91/GLHL/wiki/Troubleshooting#cant-connect-to-x-server)
 
 
 
