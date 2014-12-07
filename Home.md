@@ -24,6 +24,8 @@ GLHL o OpenGL Helper Libraries is an open crossplatform library that is an ease-
 ### References
 * [Khronos Group - Standard specifications](https://www.khronos.org/opengles/2_X/)
 * [OpenGL Wiki](http://en.wikipedia.org/wiki/OpenGL)
+* [GLX - OpenGL Graphics with the X Window System](https://www.opengl.org/registry/doc/glx1.4.pdf)
+* [Xlib Manual](http://www.x.org/docs/X11/xlib.pdf)
 
 
 ### Greetings
