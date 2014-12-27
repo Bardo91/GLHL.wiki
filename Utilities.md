@@ -1,6 +1,7 @@
 ## Summary of common useful utilities
 * [GDB](https://github.com/Bardo91/GLHL/wiki/Utilities#GDB): gcc debugger
 * [x11vnc](https://github.com/Bardo91/GLHL/wiki/Utilities#x11vnc): remote desktop
+* [CodeXL](https://github.com/Bardo91/GLHL/wiki/Utilities#codexl): GPU debugger
 
 
 ### [GDB](http://www.gnu.org/software/gdb/)
