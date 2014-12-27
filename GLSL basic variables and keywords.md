@@ -18,7 +18,7 @@ There are several keywords related to variable's types in Shading Language. Here
 ### Accessing attributes and uniforms with OpenGL
 As mentioned previously attributes and uniforms are input variables from OpenGL to shaders. OpenGL provide a set of functions that allows the user to set the value of these variables.
 
-**Accessing uniforms**: There are several ways of accessing uniform variables depend of it's type: To get the location of an uniform variable we need to call this function: _GLint glGetUniformLocation(GLuint program, const char *name);_ it returns an integer which represents that variable (Warning! If the variable is declared but not used, the compiler will ignore it and glGetUniformLocation will fail.). Once we've got the location of the variable, it can be written using functions like:
+**Accessing uniforms**: There are several ways of accessing uniform variables depend of it's type: To get the location of an uniform variable we need to call this function: _GLint glGetUniformLocation(GLuint program, const char *name);_ it returns an integer which represents that variable (Warning! If the variable is declared but not used, the compiler will ignore it and glGetUniformLocation will fail). Once we've got the location of the variable, it can be written using functions like:
 
 * void glUniform1f(GLint location, GLfloat v0);
 * void glUniform2f(GLint location, GLfloat v0, GLfloat v1);
