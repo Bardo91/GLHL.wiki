@@ -31,5 +31,9 @@ There are many parameters and configuration that can be changed to customize the
 * By default x11vnc start the vncserver with the :0 display.
 * If you decide to change the default display from :0 to another, take care about the new display's characteristics (These one must be suited to your GL application characteristics).
 
+666 TODO: continue
+
+### [CodeXL](http://developer.amd.com/tools-and-sdks/opencl-zone/codexl/)
+AMD CodeXL is a comprehensive tool suite that enables developers to harness the benefits of AMD CPUs, GPUs and APUs. It includes powerful GPU debugging, comprehensive GPU and CPU profiling, and static OpenCL™ kernel analysis capabilities, enhancing accessibility for software developers to enter the era of heterogeneous computing. AMD CodeXL is available both as a Visual Studio® extension and a standalone user interface application for Windows® and Linux®.
 
 666 TODO: continue
