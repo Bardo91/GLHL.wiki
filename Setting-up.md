@@ -3,7 +3,7 @@ There are a few examples inside test folder that shows how are project configure
 ## Dependencies
 In both, Windows and Linux, there are the sames dependencies; basically [GLEW](http://glew.sourceforge.net/) and [SOIL](http://www.lonesock.net/soil.html) libraries.
 ### Windows
-**GLEW** is currently added to GLHL on windows, so you needn't do anything.
+**GLEW** Download it from http://glew.sourceforge.net/ and create a system variable called GLEW_DIR pointing to root folder (where sources are located)
 
 **SOIL** in case of SOIL, firstly, you need to download the header and the binaries from the [official website](http://www.lonesock.net/soil.html). Afterwards, create a system variable called SOIL_DIR with the soil's directory path.
 
